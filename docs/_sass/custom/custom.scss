@@ -1,0 +1,36 @@
+// RTL support for Persian pages
+.rtl-content {
+  direction: rtl;
+  text-align: right;
+  font-family: "Vazirmatn", "Tahoma", sans-serif;
+}
+
+.rtl-content code,
+.rtl-content pre {
+  direction: ltr;
+  text-align: left;
+}
+
+.rtl-content table {
+  direction: rtl;
+}
+
+.rtl-content table th,
+.rtl-content table td {
+  text-align: right;
+}
+
+// Language switcher
+.lang-switch {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 16px;
+
+  &:hover {
+    background-color: #f6f8fa;
+  }
+}

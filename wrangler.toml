@@ -1,0 +1,20 @@
+name = "telegram-bot"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[triggers]
+crons = ["*/1 * * * *"]
+
+[vars]
+LANGUAGE = "fa"
+CHANNEL_ID = "-1000000000000"
+CHANNEL_LINK = "your-channel-@-id"
+CHANNEL_NAME = "your-channel-name"
+LOCKED_CHANNELS = "[-1000000000000]"
+OWNER_ID = "2003287522"
+OWNER_USERNAME = "Ludho0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "telegram-bot-db"
+database_id = "your-database-id"

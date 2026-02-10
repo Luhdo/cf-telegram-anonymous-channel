@@ -1,0 +1,144 @@
+{
+  "coolDown-cmd-noUser": {
+    "fa": "*خطایی در پردازش درخواست به وجود آمد، لطفا دوباره از دستور /start برای شروع بات استفاده کنید*",
+    "en": "*An error occurred while processing the request, please try again by using /start*"
+  },
+  "coolDown-cmd-noCoolDown": {
+    "fa": "*شما کوول دوون ندارید، هم اکنون می توانید پیام خود را ارسال کنید*",
+    "en": "*You do not have a cooldown, now you can send a message*"
+  },
+  "coolDown-cmd-timeRemaining": {
+    "fa": "زمان باقی مانده از کوول دوون شما:\n*",
+    "en": "Time remaining from your cooldown:\n*"
+  },
+  "coolDown-cmd-years": {
+    "fa": "سال",
+    "en": "years"
+  },
+  "coolDown-cmd-months": {
+    "fa": "ماه",
+    "en": "months"
+  },
+  "coolDown-cmd-weeks": {
+    "fa": "هفته",
+    "en": "weeks"
+  },
+  "coolDown-cmd-days": {
+    "fa": "روز",
+    "en": "days"
+  },
+  "coolDown-cmd-hours": {
+    "fa": "ساعت",
+    "en": "hours"
+  },
+  "coolDown-cmd-minutes": {
+    "fa": "دقیقه",
+    "en": "minutes"
+  },
+  "coolDown-cmd-seconds": {
+    "fa": "ثانیه",
+    "en": "seconds"
+  },
+  "start-cmd-noMember": {
+    "fa": "\u200c\n*برای استفاده از این بات خب اول باید تو چنلم جوین باشی پلشت*\n جوین شو بعدش دوباره /start بزن",
+    "en": "\u200c\n*To use this bot, you must first join the channel*\nJoin the channel and then type /start"
+  },
+  "start-cmd-welcome1": { "fa": "<b>💠 خوش اومدی", "en": "<b>💠 Welcome" },
+  "start-cmd-welcome2": {
+    "fa": "</b>\n\nبزار شیوه کار این ربات رو برات توضیح بدم\n\nتو هر پیامی که دوست داشتی، بخواد عکس باشه، بخواد فیلم باشه، بخواد وویس باشه، یا متن خالی باشه یا هرچی رو برای من میفرستی منم اون رو توی",
+    "en": "</b>\n\nLet me explain how this bot works\n\nYou can send me any message you like, whether it's a photo, a video, a voice message, or just plain text, or whatever you send me, and I'll send it to "
+  },
+  "start-cmd-welcome3": {
+    "fa": " پستش میکنم\n\nاگه اون پیام رو از افراد یا چنل های دیگه فورواردش کنی اونو همونطوری که فوروارد کردی تول چنل فوروارد میکنم\n\nبرای جلوگیری از اسپم بات یه کوول دوون داره که با کامند /cooldown میتونی ببینیش\nاگه کوول دوون داشته باشی و بخوای پیام بفرستی کوول دوون بیشتری میخوری\nپس حواست بهش باشه",
+    "en": "I'll post it\n\nIf you forward that message from other people or channels, I'll forward it to the entire channel just like you forwarded it\n\nTo prevent spam bots, it has a cooldown that you can see with the /cooldown command\nIf you have a cooldown and want to send a message, you'll get more cooldown\nSo be careful with it"
+  },
+  "start-cmd-code": {
+    "fa": "*این کد رو از کجا گیر آوردی کلک 😉*",
+    "en": "*You can get this code from anywhere, click 😉*"
+  },
+  "start-cmd-getCode": { "fa": "گرفتن کد", "en": "Get code" },
+  "noPerm": {
+    "fa": "شما دسترسی این کار را ندارید",
+    "en": "You don't have permission to do this"
+  },
+  "userUnbanned": {
+    "fa": "یوزر آنبن شد",
+    "en": "user unbanned"
+  },
+  "userUnbanned-message": {
+    "fa": "*شما آنبن شدید*\n\u200c",
+    "en": "*You are unbanned*\n\u200c"
+  },
+  "userBan-message": {
+    "fa": "*شما بن شدید*\n\nدلیل بن شدن شما:\nدلیلی وارد نشده است",
+    "en": "*You are banned*\n\nReason for being banned:\nNo reason spesified"
+  },
+  "userBan-message1": {
+    "fa": "*شما بن شدید*\n\nدلیل بن شدن شما:\n",
+    "en": "*You are banned*\n\nReason for being banned:\n"
+  },
+  "userBan-noReason": {
+    "fa": "دلیلی وارد نشده است",
+    "en": "No reason spesified"
+  },
+  "goto-message": {
+    "fa": "رفتن به پیام",
+    "en": "Go to message"
+  },
+  "message-noMember": {
+    "fa": "\u200c\n*خودت خجالت نمیکشی تو چنل جوین نیستی و میخوای پیام هم بفرستی؟*\n\nجوین شو بعدش دوباره پیامتو بفرست",
+    "en": "\u200c\n*You are not a member of the channel, so you can't send a message.*\n\nJoin the channel and then try again"
+  },
+  "message-banned1": {
+    "fa": "*شما از این بات محروم شده‌اید*\nدلیل بن شما:\n`",
+    "en": "*You are banned from this bot*\nReason for being banned:\n`"
+  },
+  "message-banned2": {
+    "fa": "`\n\nدر صورتی که فکر میکنید اشتباهی پیش آمده، به صاحب ربات پیام دهید",
+    "en": "`\n\nIf you think it was a mistake, please contact the bot owner."
+  },
+  "botOwner": {
+    "fa": "صاحب بات",
+    "en": "Bot owner"
+  },
+  "message-violation": {
+    "fa": "*لطفا ${coolDown} دقیقه صبر کنید تا بتوانید پیام دیگری ارسال کنید*\n جریمه شما: ${violation} دقیقه به کوول دوون اضافه شد\n\n میتوانید با استفاده از دستور /cooldown میزان کوول دوون باقی مانده خود را ببینید",
+    "en": "*Please wait ${coolDown} minutes before you can send another message*\n Your penalty: ${violation} minutes added to your cooldown\n\n You can see your remaining cooldown using the /cooldown command"
+  },
+  "message-coolDown": {
+    "fa": "*پیام شما با موفقیت ارسال شد*\n\nجهت ارسال پیام بعدی باید ${coolDown} دقیقه صبر کنید",
+    "en": "*Your message has been sent successfully*\n\nTo send another message, you need to wait ${coolDown} minutes"
+  },
+  "coolDown-ended": {
+    "fa": "کوول دوون شما به پایان رسید و شما میتوانید پیام دیگری ارسال کنید",
+    "en": "Your cooldown has ended and you can send another message"
+  },
+  "ban-confirmed": {
+    "fa": "*یوزر مورد نظر بن شد*\n\n*نام:* `${name}`\n*آیدی:* `${username}`",
+    "en": "*User has been banned*\n\n*Name:* `${name}`\n*ID:* `${username}`"
+  },
+  "ban-confirmed-reason": {
+    "fa": "*یوزر مورد نظر بن شد*\n\n*نام:* `${name}`\n*آیدی:* `${username}`\n*دلیل بن شدن:* `${reason}`",
+    "en": "*User has been banned*\n\n*Name:* `${name}`\n*ID:* `${username}`\n*Reason:* `${reason}`"
+  },
+  "unban-confirmed": {
+    "fa": "*یوزر مورد نظر آنبن شد*\n\n*نام:* `${name}`\n*آیدی:* `${username}`",
+    "en": "*User has been unbanned*\n\n*Name:* `${name}`\n*ID:* `${username}`"
+  },
+  "no-banned-users": {
+    "fa": "یوزر بن شده‌ای وجود ندارد",
+    "en": "No banned users"
+  },
+  "banned-user-info": {
+    "fa": "یوزر: <b>${name}</b>\nیوزرنیم: <b>${username}</b>\nدلیل بن: <b>${reason}</b>\n\nمیزان استفاده: <b>${count}</b>",
+    "en": "User: <b>${name}</b>\nUsername: <b>${username}</b>\nBan reason: <b>${reason}</b>\n\nUsage count: <b>${count}</b>"
+  },
+  "empty": {
+    "fa": "خالی",
+    "en": "empty"
+  },
+  "unban-button": {
+    "fa": "حذف بن",
+    "en": "Remove ban"
+  }
+}

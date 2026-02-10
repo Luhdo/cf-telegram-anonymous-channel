@@ -1,0 +1,5 @@
+{% if page.lang == "en" %}
+  <a href="{{ site.baseurl }}/fa/{{ page.counterpart | default: '' }}" class="lang-switch">فارسی</a>
+{% elsif page.lang == "fa" %}
+  <a href="{{ site.baseurl }}/en/{{ page.counterpart | default: '' }}" class="lang-switch">English</a>
+{% endif %}

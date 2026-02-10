@@ -2,8 +2,8 @@ title: Telegram Anonymous to Channel Bot
 description: Deploy your own anonymous Telegram channel bot on Cloudflare Workers
 remote_theme: just-the-docs/just-the-docs
 
-baseurl: "/telegram-anonymous-to-channel-cloudflare"
-url: "https://ludho0.github.io"
+baseurl: "/cf-telegram-anonymous-channel"
+url: "https://luhdo.github.io"
 
 markdown: kramdown
 kramdown:
@@ -31,6 +31,6 @@ defaults:
 
 aux_links:
   "GitHub":
-    - "https://github.com/Ludho0/telegram-anonymous-to-channel-cloudflare"
+    - "https://github.com/Luhdo/cf-telegram-anonymous-channel"
 
 search_enabled: true

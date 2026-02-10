@@ -25,6 +25,6 @@
     "prettier": "^3.8.1",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.55.0",
-    "wrangler": "^3.105.0"
+    "wrangler": "^4.64.0"
   }
 }

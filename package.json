@@ -14,7 +14,7 @@
     "check": "tsc && eslint src/ && prettier --check \"src/**/*.{ts,json}\""
   },
   "dependencies": {
-    "grammy": "^1.35.0"
+    "grammy": "^1.40.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250109.0",
